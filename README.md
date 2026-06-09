@@ -1,4 +1,4 @@
-# SCT_ML_1
+# SCT_ML_2
 ## Task
 This project is assigned as part of my internship at SkillCraft Technology in the domain of Machine Learning.
 ## Objective
